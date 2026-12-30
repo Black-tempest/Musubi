@@ -1,3 +1,9 @@
+# CONTEXT — Projet Musubi (v3)
+
+Ce fichier sert de mémoire pour reprendre le projet à tout moment.
+Si une nouvelle conversation commence, colle ce fichier en premier.
+
+---
 ## ⚠️ RÈGLES D'OR POUR L'IA (À LIRE EN PREMIER)
 
 1. **L'utilisateur (Raijin) est sur téléphone Android** et utilise GitHub mobile. Il n'est PAS développeur.
